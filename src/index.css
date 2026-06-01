@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=IBM Plex+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0f172a;
+  --color-navy-mid: #1e293b;
+  --color-blue: #1d6ee6;
+  --color-blue-bright: #3b8bff;
+  --color-blue-pale: #eff6ff;
+  --color-cyan: #0ea5e9;
+  --color-snow: #f8fafc;
+  --color-muted: #64748b;
+  --color-muted-light: #94a3b8;
+  --color-wa: #25d366;
+  --color-border: #e2e8f0;
+  --color-border-blue: #bfdbfe;
+
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-ticker: ticker 20s linear infinite;
+  --animate-orbit1: orbit1 12s linear infinite;
+  --animate-orbit2: orbit2 12s linear infinite;
+  --animate-orbit3: orbit3 12s linear infinite;
+  --animate-orbit4: orbit4 12s linear infinite;
+  --animate-progress: barProgress 2.5s ease-out 1s forwards;
+  --animate-pulse-dot: pulseDot 1.5s ease-out infinite;
+  --animate-scroll-bounce: scrollBounce 2s ease-in-out infinite;
+  --animate-btn-spin: btnSpin 0.7s linear infinite;
+  --animate-spin-slow: spinSlow 20s linear infinite;
+  --animate-spin-rev: spinRev 30s linear infinite;
+}
+
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+@keyframes ticker { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+@keyframes orbit1 { from{transform:rotate(0deg) translateX(120px) rotate(0deg)} to{transform:rotate(360deg) translateX(120px) rotate(-360deg)} }
+@keyframes orbit2 { from{transform:rotate(90deg) translateX(120px) rotate(-90deg)} to{transform:rotate(450deg) translateX(120px) rotate(-450deg)} }
+@keyframes orbit3 { from{transform:rotate(180deg) translateX(120px) rotate(-180deg)} to{transform:rotate(540deg) translateX(120px) rotate(-540deg)} }
+@keyframes orbit4 { from{transform:rotate(270deg) translateX(120px) rotate(-270deg)} to{transform:rotate(630deg) translateX(120px) rotate(-630deg)} }
+@keyframes barProgress { from{width:0} to{width:78%} }
+@keyframes pulseDot { 0%{box-shadow:0 0 0 0 rgba(14,165,233,0.5)} 70%{box-shadow:0 0 0 8px rgba(14,165,233,0)} 100%{box-shadow:0 0 0 0 rgba(14,165,233,0)} }
+@keyframes scrollBounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(6px)} }
+@keyframes btnSpin { to{transform:rotate(360deg)} }
+@keyframes spinSlow { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+@keyframes spinRev { from{transform:rotate(0deg)} to{transform:rotate(-360deg)} }
+@keyframes fadeUp { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+
+/* Scroll reveal */
+.reveal { opacity:0; transform:translateY(28px); transition:opacity 0.7s ease,transform 0.7s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+.reveal-left { opacity:0; transform:translateX(-28px); transition:opacity 0.7s ease,transform 0.7s ease; }
+.reveal-left.visible { opacity:1; transform:translateX(0); }
+.reveal-right { opacity:0; transform:translateX(28px); transition:opacity 0.7s ease,transform 0.7s ease; }
+.reveal-right.visible { opacity:1; transform:translateX(0); }
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); background: #ffffff; color: #0f172a; overflow-x: hidden; line-height: 1.6; }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #1d6ee6; border-radius: 3px; }
+
+.gradient-text {
+  background: linear-gradient(135deg, #1d6ee6, #0ea5e9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Subtle dot grid for sections */
+.dot-grid {
+  background-image: radial-gradient(circle, #cbd5e1 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Light blue tinted section */
+.section-tint {
+  background: linear-gradient(180deg, #f8fafc 0%, #eff6ff 100%);
+}
