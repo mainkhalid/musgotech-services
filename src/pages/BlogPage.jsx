@@ -3,7 +3,7 @@ import { Calendar, Clock, User, ArrowRight, ChevronLeft, Tag, Search, BookOpen }
 import { Link } from 'react-router-dom';
 import PageHero from '../components/PageHero';
 import CTABanner from '../components/CTABanner';
-import { MaintenanceImg, inkPack, digitalPrinting, businessPrinting, printerImg, printerImg2 } from '../assets/assets';
+import { blogImgs } from '../assets/assets';
 
 const categories = ['All', 'Maintenance Tips', 'Spare Parts', 'Printing Guides', 'Industry News'];
 
@@ -17,7 +17,7 @@ const blogPosts = [
     author: 'Musgotech Team',
     date: '2025-11-15',
     readTime: '8 min read',
-    image: inkPack,
+    image: blogImgs.blog1,
     featured: true,
     content: `
       <h2>What Is a Copier Developer?</h2>
@@ -50,7 +50,7 @@ const blogPosts = [
     author: 'Musgotech Team',
     date: '2025-10-28',
     readTime: '5 min read',
-    image: MaintenanceImg,
+    image: blogImgs.blog3,
     featured: false,
     content: `
       <h2>Understanding Your Fuser Unit</h2>
@@ -77,7 +77,7 @@ const blogPosts = [
     author: 'Musgotech Team',
     date: '2025-10-10',
     readTime: '6 min read',
-    image: printerImg2,
+    image: blogImgs.blog2,
     featured: false,
     content: `
       <h2>The Toner Debate</h2>
@@ -113,7 +113,7 @@ const blogPosts = [
     author: 'Musgotech Team',
     date: '2025-09-20',
     readTime: '4 min read',
-    image: businessPrinting,
+    image: blogImgs.blog4,
     featured: false,
     content: `
       <h2>First Impressions Matter</h2>
@@ -142,7 +142,7 @@ const blogPosts = [
     author: 'Musgotech Team',
     date: '2025-09-05',
     readTime: '7 min read',
-    image: printerImg,
+    image: blogImgs.blog5,
     featured: true,
     content: `
       <h2>Why Preventive Maintenance?</h2>
@@ -183,7 +183,7 @@ const blogPosts = [
     author: 'Musgotech Team',
     date: '2025-08-22',
     readTime: '5 min read',
-    image: digitalPrinting,
+    image: blogImgs.blog6,
     featured: false,
     content: `
       <h2>Understanding the Difference</h2>

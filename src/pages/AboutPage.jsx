@@ -1,7 +1,7 @@
 import { Users, Target, Eye, Heart, Award, MapPin, Phone, Mail, MessageCircle } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import CTABanner from '../components/CTABanner';
-import { logo } from '../assets/assets';
+import { blogImgs } from '../assets/assets';
 
 const values = [
   { icon: Heart, title: 'Customer First', desc: 'Every decision we make starts with how it impacts our clients. Your satisfaction drives everything we do.' },
@@ -59,8 +59,8 @@ export default function AboutPage() {
             {/* Logo / Visual  */}
             <div className="flex items-center justify-center">
               <div className="relative">
-                <div className="w-[300px] h-[300px] rounded-3xl bg-gradient-to-br from-blue-pale to-blue/10 border border-blue/15 flex items-center justify-center shadow-2xl shadow-blue/10">
-                  <img src={logo} alt="Musgotech Logo" className="w-48 h-auto object-contain" />
+                <div className="w-[350px] h-[350px] rounded-3xl bg-gradient-to-br from-blue-pale to-blue/10 border border-blue/15 flex items-center justify-center shadow-2xl shadow-blue/10">
+                  <img src={blogImgs.blog1} alt="Musgotech Logo" className="w-full h-auto object-contain" />
                 </div>
                 {/* Decorative elements */}
                 <div className="absolute -top-4 -right-4 w-20 h-20 rounded-2xl bg-blue/8 border border-blue/15 -z-10" style={{ transform: 'rotate(12deg)' }} />

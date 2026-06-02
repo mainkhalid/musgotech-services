@@ -32,6 +32,13 @@ import tonerCartridge from '../assets/spare-parts/tonerCartridge.jpg';
 import printerRoller from '../assets/spare-parts/printer-roller.jpg';
 import thermistorSensor from '../assets/spare-parts/thermistorSensor.jpg';
 import printerBelt from '../assets/spare-parts/printer-belt.jpg';
+//blogs
+import blog1 from '../assets/blogs/blog1.jpeg';
+import blog2 from '../assets/blogs/blog2.jpeg';
+import blog3 from '../assets/blogs/blog3.jpeg';
+import blog4 from '../assets/blogs/blog4.jpeg';
+import blog5 from '../assets/blogs/blog5.jpeg';
+import blog6 from '../assets/blogs/blog6.jpeg';
 
 export {
     logo,
@@ -70,4 +77,12 @@ export const sparePartsImg = {
     printerRoller,
     thermistorSensor,
     printerBelt
+}
+export const blogImgs = {
+    blog1,
+    blog2,
+    blog3,
+    blog4,
+    blog5,
+    blog6
 }
