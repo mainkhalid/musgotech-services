@@ -9,7 +9,7 @@ import AboutPage from './pages/AboutPage';
 import ServicesPage from './pages/ServicesPage';
 import SparePartsPage from './pages/SparePartsPage';
 import RatingsPage from './pages/RatingsPage';
-import {BlogListPage} from './pages/BlogPage';
+import {BlogListPage, BlogPostPage} from './pages/BlogPage';
 import FAQPage from './pages/FAQPage';
 import ContactPage from './pages/ContactPage';
 
@@ -37,6 +37,7 @@ export default function App() {
         <Route path="/spare-parts" element={<MainLayout><SparePartsPage /></MainLayout>} />
         <Route path="/ratings" element={<MainLayout><RatingsPage /></MainLayout>} />
         <Route path="/blog" element={<MainLayout><BlogListPage /></MainLayout>} />
+        <Route path="/blog/:slug" element={<MainLayout><BlogPostPage /></MainLayout>} />
         <Route path="/faq" element={<MainLayout><FAQPage /></MainLayout>} />
         <Route path="/contact" element={<MainLayout><ContactPage /></MainLayout>} />
       </Routes>

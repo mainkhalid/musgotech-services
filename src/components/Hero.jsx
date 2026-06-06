@@ -1,5 +1,5 @@
 import { MessageCircle, Phone, ArrowRight, Printer, Monitor, Cpu, CheckCircle } from 'lucide-react';
-import { printerImg2 } from '../assets/assets'
+import { printerImg2, brandLogos } from '../assets/assets'
 
 export default function Hero() {
   return (
@@ -111,11 +111,16 @@ export default function Hero() {
             <div className="absolute w-[300px] h-[300px] pointer-events-none">
               <div className="absolute rounded-full border border-dashed border-blue/15 animate-[spinSlow_20s_linear_infinite]" style={{ inset: '-30px' }} />
               <div className="absolute rounded-full border border-dashed border-cyan/10 animate-[spinRev_30s_linear_infinite]" style={{ inset: '-65px' }} />
-              {['HP', 'Canon', 'Epson', 'Brother'].map((brand, i) => (
-                <div key={brand}
-                  className="absolute top-1/2 left-1/2 -mt-4 -ml-4 w-9 h-9 rounded-full bg-white border border-slate-200 shadow-md flex items-center justify-center text-[9px] font-bold text-blue tracking-wide"
+              {[
+                { name: 'hp', logo: brandLogos.hp },
+                { name: 'canon', logo: brandLogos.canon },
+                { name: 'epson', logo: brandLogos.epson },
+                { name: 'brother', logo: brandLogos.brother }
+              ].map((brand, i) => (
+                <div key={brand.name}
+                  className="absolute top-1/2 left-1/2 -mt-6 -ml-6 w-12 h-12 rounded-full bg-white border border-slate-200 shadow-md flex items-center justify-center p-1"
                   style={{ animation: `orbit${i + 1} 12s linear infinite` }}>
-                  {brand}
+                  <img src={brand.logo} alt={brand.name} className="w-full h-full object-contain" />
                 </div>
               ))}
             </div>

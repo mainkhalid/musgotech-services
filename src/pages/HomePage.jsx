@@ -1,6 +1,5 @@
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import Hero from '../components/Hero';
-import Ticker from '../components/Ticker';
 import Services from '../components/Services';
 import HowItWorks from '../components/HowItWorks';
 import WhyUs from '../components/WhyUs';
@@ -13,7 +12,6 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <Ticker />
       <Services />
       <HowItWorks />
       <WhyUs />

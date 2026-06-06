@@ -32,6 +32,17 @@ import tonerCartridge from '../assets/spare-parts/tonerCartridge.jpg';
 import printerRoller from '../assets/spare-parts/printer-roller.jpg';
 import thermistorSensor from '../assets/spare-parts/thermistorSensor.jpg';
 import printerBelt from '../assets/spare-parts/printer-belt.jpg';
+import transferBelt from '../assets/spare-parts/transfer-belt.jpeg';
+import FS4200Roller from '../assets/spare-parts/FS4200roller.jpeg';
+import UpperFuserRoller from '../assets/spare-parts/UpperFuserRoller.jpeg';
+import DeveloperPowder from '../assets/spare-parts/developerPowder.jpeg';
+import DeveloperChip from '../assets/spare-parts/developerChip.jpeg';
+import FuserSleeve from '../assets/spare-parts/fuserSleeve.jpeg';
+import OPCDrum from '../assets/spare-parts/OPC-Drum.jpeg'
+import TonerKit from '../assets/spare-parts/TonerKit.jpeg';
+import Toner58A from '../assets/spare-parts/Toner58A.jpeg';
+import DV616Yellow from '../assets/spare-parts/DV-616Y-Yellow.jpg';
+import DV311C from '../assets/spare-parts/DV-311C.jpeg';
 //blogs
 import blog1 from '../assets/blogs/blog1.jpeg';
 import blog2 from '../assets/blogs/blog2.jpeg';
@@ -76,7 +87,18 @@ export const sparePartsImg = {
     tonerCartridge,
     printerRoller,
     thermistorSensor,
-    printerBelt
+    printerBelt,
+    transferBelt,
+    FS4200Roller,
+    Toner58A,
+    DV616Yellow,
+    DV311C,
+    UpperFuserRoller,
+    DeveloperPowder,
+    DeveloperChip,
+    FuserSleeve,
+    OPCDrum,
+    TonerKit
 }
 export const blogImgs = {
     blog1,

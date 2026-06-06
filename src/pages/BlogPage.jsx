@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Calendar, Clock, User, ArrowRight, ChevronLeft, Tag, Search, BookOpen } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import PageHero from '../components/PageHero';
 import CTABanner from '../components/CTABanner';
 import { blogImgs } from '../assets/assets';
@@ -318,7 +318,8 @@ export function BlogListPage() {
   );
 }
 
-export function BlogPostPage({ slug }) {
+export function BlogPostPage() {
+  const { slug } = useParams();
   const post = blogPosts.find(p => p.slug === slug);
   const relatedPosts = blogPosts.filter(p => p.id !== post?.id && p.category === post?.category).slice(0, 2);
 
